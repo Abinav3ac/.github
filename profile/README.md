@@ -186,6 +186,17 @@ Our vision is to bring together security researchers and developers to build inn
 <img src="https://img.shields.io/badge/EXPLORE%20PROJECT%20HELLHOUND-171717?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/Multi--Agent_Web_Vulnerability_Detection-172554?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI--Powered_OSINT-312E81?style=flat-square"/>
+<img src="https://img.shields.io/badge/Bug_Bounty_Automation-172554?style=flat-square"/>
+<img src="https://img.shields.io/badge/Centralized_AI_Security_Tools-312E81?style=flat-square"/>
+<img src="https://img.shields.io/badge/Offensive_Security_Research-172554?style=flat-square"/>
+<img src="https://img.shields.io/badge/Intelligent_Security_Automation-312E81?style=flat-square"/>
+
+</div>
+
 </td>
 </tr>
 </table>
