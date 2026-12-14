@@ -85,20 +85,8 @@ An autonomous SSRF reconnaissance and validation framework that detects unsafe s
 
 ---
 
-#### 03. Spectre — DNS Tunneling Detection Tool
 
-<a href="https://github.com/projecthellhound/Spectre">
-<img src="https://img.shields.io/badge/REPOSITORY-Spectre-172554?style=flat-square&logo=github&logoColor=00D9FF" alt="Spectre Repository"/>
-</a>
-<img src="https://img.shields.io/badge/STATUS-ACTIVE-16A34A?style=flat-square" alt="Active"/>
-
-A real-time DNS tunneling detection engine that identifies covert data exfiltration and command-and-control activity through entropy analysis, anomalous query patterns, subdomain abuse detection, and frequency-based behavioral correlation.
-
-**Core Focus:** DNS Traffic Analysis · Entropy Detection · Data Exfiltration Detection · C2 Traffic Analysis
-
----
-
-#### 04. CrossForge — CSRF Agent
+#### 03. CrossForge — CSRF Agent
 
 <a href="https://github.com/projecthellhound/CrossForge">
 <img src="https://img.shields.io/badge/REPOSITORY-CrossForge-172554?style=flat-square&logo=github&logoColor=00D9FF" alt="CrossForge Repository"/>
@@ -108,6 +96,19 @@ A real-time DNS tunneling detection engine that identifies covert data exfiltrat
 An autonomous adaptive CSRF detection framework that simulates real cross-origin attack scenarios, performs forensic-grade token validation and state-change analysis, and delivers exploit-ready vulnerability intelligence with multi-session verification and false-positive-resistant detection.
 
 **Core Focus:** CSRF Detection · Cross-Origin Testing · Token Validation · State-Change Analysis · Multi-Session Verification
+
+---
+
+#### 04. Spectre — DNS Tunneling Detection Tool
+
+<a href="https://github.com/projecthellhound/Spectre">
+<img src="https://img.shields.io/badge/REPOSITORY-Spectre-172554?style=flat-square&logo=github&logoColor=00D9FF" alt="Spectre Repository"/>
+</a>
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-16A34A?style=flat-square" alt="Active"/>
+
+A real-time DNS tunneling detection engine that identifies covert data exfiltration and command-and-control activity through entropy analysis, anomalous query patterns, subdomain abuse detection, and frequency-based behavioral correlation.
+
+**Core Focus:** DNS Traffic Analysis · Entropy Detection · Data Exfiltration Detection · C2 Traffic Analysis
 
 ---
 
