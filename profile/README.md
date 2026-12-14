@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-Rithish%20Abinav-172554?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
 </a>
  <a href="https://abinav3ac.github.io">
-  <img src="https://img.shields.io/badge/PORTFOLIO-0B1B3A?style=for-the-badge&logo=githubpages&logoColor=60A5FA&labelColor=050816" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/PORTFOLIO-ALPH_X3-0B1B3A?style=for-the-badge&logo=githubpages&logoColor=60A5FA&labelColor=050816" alt="Portfolio"/>
 </a>
 <a href="https://tryhackme.com/p/ALPH4X3">
 <img src="https://img.shields.io/badge/TryHackMe-ALPH4X3-312E81?style=for-the-badge&logo=tryhackme&logoColor=A78BFA" alt="TryHackMe"/>
@@ -72,10 +72,10 @@ A multi-phase autonomous LDAP injection testing framework that performs intellig
 
 ---
 
-#### 02. GateForge — SSRF Agent
+#### 02. Sentinel — SSRF Agent
 
-<a href="https://github.com/projecthellhound/GateForge">
-<img src="https://img.shields.io/badge/REPOSITORY-GateForge-172554?style=flat-square&logo=github&logoColor=00D9FF" alt="GateForge Repository"/>
+<a href="https://github.com/projecthellhound/Sentinel">
+<img src="https://img.shields.io/badge/REPOSITORY-Sentinel-172554?style=flat-square&logo=github&logoColor=00D9FF" alt="Sentinel Repository"/>
 </a>
 <img src="https://img.shields.io/badge/STATUS-ACTIVE-16A34A?style=flat-square" alt="Active"/>
 
@@ -103,7 +103,7 @@ A real-time DNS tunneling detection engine that identifies covert data exfiltrat
 <a href="https://github.com/projecthellhound/CrossForge">
 <img src="https://img.shields.io/badge/REPOSITORY-CrossForge-172554?style=flat-square&logo=github&logoColor=00D9FF" alt="CrossForge Repository"/>
 </a>
-<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-D97706?style=flat-square" alt="In Development"/>
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-16A34A?style=flat-square" alt="Active"/>
 
 An autonomous adaptive CSRF detection framework that simulates real cross-origin attack scenarios, performs forensic-grade token validation and state-change analysis, and delivers exploit-ready vulnerability intelligence with multi-session verification and false-positive-resistant detection.
 
@@ -118,7 +118,7 @@ An autonomous adaptive CSRF detection framework that simulates real cross-origin
 <a href="https://github.com/projecthellhound/HellCorp">
 <img src="https://img.shields.io/badge/REPOSITORY-HellCorp-172554?style=flat-square&logo=github&logoColor=00D9FF" alt="HellCorp Repository"/>
 </a>
-<img src="https://img.shields.io/badge/STATUS-ACTIVE-16A34A?style=flat-square" alt="Active"/>
+<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-D97706?style=flat-square" alt="In Development"/>
 
 **HellCorp Global Enterprise (HGE)** is a realistic enterprise attack-simulation platform designed for practicing advanced web exploitation, business-logic abuse, infrastructure pivoting, and multi-stage vulnerability chaining in modern corporate environments.
 
