@@ -119,7 +119,7 @@ A real-time DNS tunneling detection engine that identifies covert data exfiltrat
 <a href="https://github.com/projecthellhound/HellCorp">
 <img src="https://img.shields.io/badge/REPOSITORY-HellCorp-172554?style=flat-square&logo=github&logoColor=00D9FF" alt="HellCorp Repository"/>
 </a>
-<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-D97706?style=flat-square" alt="In Development"/>
+<img src="https://img.shields.io/badge/STATUS-UPGRADING-D97706?style=flat-square" alt="UPGRADING"/>
 
 **HellCorp Global Enterprise (HGE)** is a realistic enterprise attack-simulation platform designed for practicing advanced web exploitation, business-logic abuse, infrastructure pivoting, and multi-stage vulnerability chaining in modern corporate environments.
 
