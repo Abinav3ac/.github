@@ -23,7 +23,6 @@
 <a href="mailto:rithish81abinav@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact%20Me-4C1D95?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/>
 </a>
-</p>
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=Abinav3ac&style=flat-square&color=6366F1&label=PROFILE+VIEWS" alt="Profile views"/>
 
