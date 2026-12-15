@@ -1,18 +1,15 @@
+ <div align="center">
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:172554,100:7C3AED&height=190&section=header&text=RITHISH%20ABINAV%20AC&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=OFFENSIVE%20SECURITY%20%7C%20AUTONOMOUS%20SECURITY%20TOOLS&descAlignY=60&descSize=14" alt="Rithish Abinav AC — Offensive Security"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080510,45:24113F,75:4C1D95,100:8B5CF6&height=190&section=header&text=RITHISH%20ABINAV%20AC&fontSize=38&fontColor=E9D5FF&fontAlignY=38&desc=OFFENSIVE%20SECURITY%20%7C%20AUTONOMOUS%20SECURITY%20TOOLS&descAlignY=60&descSize=14" alt="Purple Cybersecurity Header"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Offensive+Security+Engineer;Autonomous+Security+Tool+Builder;Web+Application+%26+API+Security;AI+%2F+LLM+Security+Testing;Researching.+Building.+Validating." alt="Typing Introduction"/>
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=850&lines=Offensive+Security+Engineer;Autonomous+Security+Tool+Builder;Web+Application+%26+API+Security;AI+%2F+LLM+Security+Testing;Researching.+Building.+Validating." alt="Typing introduction"/>
 
 <p>
 <a href="https://github.com/Abinav3ac">
 <img src="https://img.shields.io/badge/GitHub-Abinav3ac-111827?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/rithish06abinav/">
-<img src="https://img.shields.io/badge/LinkedIn-RITHISH%20ABINAV-172554?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Rithish%20Abinav-172554?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
 </a>
  <a href="https://abinav3ac.github.io">
   <img src="https://img.shields.io/badge/PORTFOLIO-ALPH_X3-0B1B3A?style=for-the-badge&logo=githubpages&logoColor=60A5FA&labelColor=050816" alt="Portfolio"/>
@@ -22,9 +19,9 @@
 </a>
 <a href="mailto:rithish81abinav@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact%20Me-4C1D95?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/>
- </a>
 </a>
-<div align="center">
+</p>
+
 <img src="https://komarev.com/ghpvc/?username=Abinav3ac&style=flat-square&color=6366F1&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
@@ -281,7 +278,7 @@ I'm interested in offensive security research, vulnerability discovery, autonomo
  
 <div align="center">
  
-### `LEARN TO BREAK - THEN DEFEND.`
+### `LEARN TO BREAK, THEN DEFEND.`
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:172554,100:050816&height=110&section=footer" alt="Blue and Purple Hacker Footer"/>
 
