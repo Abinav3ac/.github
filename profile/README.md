@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/GitHub-Abinav3ac-111827?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/rithish06abinav/">
-<img src="https://img.shields.io/badge/LinkedIn-Rithish%20Abinav-172554?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-172554?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
 </a>
  <a href="https://abinav3ac.github.io">
   <img src="https://img.shields.io/badge/PORTFOLIO-ALPH_X3-0B1B3A?style=for-the-badge&logo=githubpages&logoColor=60A5FA&labelColor=050816" alt="Portfolio"/>
